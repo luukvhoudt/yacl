@@ -8,5 +8,42 @@
     ]
   },
   "newProjectRoot": "projects",
-  "projects": {}
+  "projects": {
+    "file": {
+      "projectType": "library",
+      "root": "projects/file",
+      "sourceRoot": "projects/file/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/file/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/file/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/file/tsconfig.spec.json"
+          }
+        },
+        "lint": {
+          "builder": "@angular-eslint/builder:lint",
+          "options": {
+            "lintFilePatterns": [
+              "projects/file/**/*.ts",
+              "projects/file/**/*.html"
+            ],
+            "eslintConfig": "projects/file/eslint.config.mjs"
+          }
+        }
+      }
+    }
+  }
 }

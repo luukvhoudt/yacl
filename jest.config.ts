@@ -3,7 +3,9 @@ import type { Config } from 'jest';
 const config: Config = {
   moduleFileExtensions: ['ts', 'js', 'html', 'json', 'mjs'],
   preset: 'jest-preset-angular',
-  projects: [],
+  projects: [
+    '<rootDir>/projects/file/jest.config.ts'
+  ],
   setupFilesAfterEnv: [
     '<rootDir>/setup-jest.ts'
   ],

@@ -27,4 +27,12 @@
     "target": "ES2022"
   },
   "files": ["./setup-jest.ts"],
+  "references": [
+    {
+      "path": "./projects/file/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/file/tsconfig.spec.json"
+    }
+  ]
 }
